@@ -1,0 +1,4 @@
+ItemID,Type,Title,Severity,Owner,MitigationPlan,Status
+R-01,Risk,Third-party API or vendor deliverable slip,High,Project Manager,Enforce bi-weekly milestone gates and contract SLA checkpoints,Active
+D-01,Dependency,Schema & UAT environment freeze prior to integration testing,High,Solution Architect,Lock API/schema contracts before sprint N-1,Open
+M-01,Milestone,UAT Sign-Off & Production Cutover Readiness,Critical,PM & Product Owner,Execute pre-cutover checklist and hypercare roster,Planned
