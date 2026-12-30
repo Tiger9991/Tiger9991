@@ -1,0 +1,3 @@
+ReqID,Description,Priority,UATCase,Status
+DQ-FR-01,"Halt BI/ML downstream refresh when referential integrity failure exceeds 0%",Critical,UAT-DQ-01,Baseline Approved
+DQ-FR-02,"Publish daily dataset pass-rate scorecard with automated root-cause tags",High,UAT-DQ-02,Baseline Approved
