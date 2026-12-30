@@ -1,0 +1,3 @@
+ReqID,Description,Priority,UATCase,Status
+UAT-FR-01,"Block release approval if any Critical/High requirement lacks passing UAT sign-off",Critical,UAT-GO-01,Baseline Approved
+UAT-FR-02,"Track defect turnaround SLA and root-cause category across UAT cycles",High,UAT-GO-02,Baseline Approved
